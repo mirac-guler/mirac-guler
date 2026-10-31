@@ -4,7 +4,7 @@
 
 **Computer Engineering student at Bahçeşehir University · Curious about how systems work. Passionate about turning ideas into usable products.**
 
-[Play my Word Game](https://mirac-guler.github.io/kelime-oyunu/) · [Explore my projects](https://github.com/mirac-guler?tab=repositories)
+[Expense Tracker](https://github.com/mirac-guler/expense-tracker) · [Play my Word Game](https://mirac-guler.github.io/kelime-oyunu/) · [Explore my projects](https://github.com/mirac-guler?tab=repositories)
 
 </div>
 
@@ -16,7 +16,18 @@ I'm interested in more than getting a program to run — I want to understand **
 
 For me, building a project goes beyond working code. It also means getting the rules right, validating the data, and improving the experience through user feedback. I learn by experimenting, asking questions, and making things.
 
-### Featured project
+### Featured projects
+
+#### 💸 [Expense Tracker](https://github.com/mirac-guler/expense-tracker) — Full Stack
+
+**My most complete project so far, and my first full-stack application.** Built with Python, FastAPI, SQLite, and vanilla JavaScript, it connects a responsive frontend to my own REST API and database.
+
+- Create, view, edit, and delete expenses, with categories and automatic spending totals.
+- Validate request data with Pydantic and store expenses persistently in SQLite.
+- Connect the frontend to the backend using the Fetch API, with CORS and basic API error handling.
+- Bring the complete flow together: **Frontend → HTTP → FastAPI → SQL → SQLite**.
+
+This project marks my move from frontend-only applications to building the API, backend logic, and database layer behind them.
 
 #### 🧩 [Word Game](https://github.com/mirac-guler/kelime-oyunu)
 
@@ -29,14 +40,14 @@ A browser-based take on a Turkish TV word-game format, with a cozy, nostalgic fe
 
 **[Play it live →](https://mirac-guler.github.io/kelime-oyunu/)**
 
-### Other projects
+### Project overview
 
 | Project | What it explores |
 | :--- | :--- |
+| **[Expense Tracker](https://github.com/mirac-guler/expense-tracker)** | **Full-stack development:** FastAPI REST API, Pydantic validation, SQLite persistence, and frontend–backend integration |
 | [Redis Workshop](https://github.com/mirac-guler/redis-workshop) | Redis data structures, Docker setup, Redis CLI, and a leaderboard demo |
 | [Movie Explorer](https://github.com/mirac-guler/movie-explorer) | Movie search, details, and ratings using the OMDb REST API |
 | [Calculator](https://github.com/mirac-guler/calculator) | Keyboard support, calculation history, and DEC / BIN / HEX representations |
-| [My First Web App](https://github.com/mirac-guler/firstwebsite) | A responsive to-do app with persistent tasks and completion tracking |
 
 ### What I'm learning and exploring
 
