@@ -16,6 +16,15 @@ I’m drawn to the backend work behind financial products, from validating trans
 
 ### Featured projects
 
+#### 🗃️ [Redis Workshop](https://github.com/mirac-guler/redis-workshop)
+
+A hands-on Redis workshop co-created for the Database Systems course at SRH Berlin University of Applied Sciences. It covers in-memory storage, RDB and AOF persistence, and the trade-offs behind Redis data structures.
+
+- I set up the repository and Docker Compose configuration so participants can run Redis locally and follow the examples in Redis CLI.
+- I documented strings, lists, hashes, and sorted sets, including a sorted-set leaderboard that ranks players by score.
+
+**[View the workshop slides →](https://github.com/mirac-guler/redis-workshop/blob/main/redis-workshop.pdf)**
+
 #### 💸 [Expense Tracker](https://github.com/mirac-guler/expense-tracker) — Full Stack
 
 A full-stack app for recording and categorizing expenses and tracking spending totals. I built the REST API with Python and FastAPI, used Pydantic to validate requests, and stored expenses in SQLite. The JavaScript frontend uses the Fetch API to create, update, and delete entries.
@@ -34,7 +43,6 @@ A Turkish word puzzle built with HTML, CSS, and JavaScript. I worked on the time
 
 | Project | What it explores |
 | :--- | :--- |
-| [Redis Workshop](https://github.com/mirac-guler/redis-workshop) | Redis data structures, Docker setup, and a leaderboard demo. |
 | [Movie Explorer](https://github.com/mirac-guler/movie-explorer) | Uses the OMDb API to search for movies and display details and ratings. |
 | [Calculator](https://github.com/mirac-guler/calculator) | Supports keyboard input, calculation history, and decimal, binary, and hexadecimal views. |
 
