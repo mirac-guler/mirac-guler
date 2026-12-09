@@ -1,89 +1,25 @@
-<div align="center">
+# Mirac Mert Güler
 
-# Hi, I'm Mirac Mert Güler 👋
+I’m a Computer Engineering student at Bahçeşehir University pursuing a career in software development. I’m interested in backend development with Java and C#/.NET, especially in fintech, and I’m looking for a software development internship.
 
-**Computer Engineering student at Bahçeşehir University · Curious about how systems work. Passionate about turning ideas into usable products.**
+I’m drawn to the backend work behind financial products, from validating transaction data to keeping records consistent. In my expense tracker, I got hands-on practice with request validation, database persistence, and spending calculations.
 
-[Expense Tracker](https://github.com/mirac-guler/expense-tracker) · [Play my Word Game](https://mirac-guler.github.io/kelime-oyunu/) · [Explore my projects](https://github.com/mirac-guler?tab=repositories)
+## Projects
 
-</div>
+### [Expense Tracker](https://github.com/mirac-guler/expense-tracker)
 
----
+A full-stack app for recording and categorizing expenses and tracking spending totals. I built the REST API with Python and FastAPI, used Pydantic to validate requests, and stored expenses in SQLite. The JavaScript frontend uses the Fetch API to create, update, and delete entries.
 
-### About me
+### [MediDrone CVRP](https://github.com/Skroople/MediDrone_CVRP)
 
-I'm interested in more than getting a program to run — I want to understand **why and how it works**. I'm exploring compilers, operating systems, and systems programming while turning small ideas into applications people can use.
+My team built a Python desktop app for planning medical drone delivery routes in Istanbul for our CMP3005 Analysis of Algorithms course. We compared Clarke–Wright Savings, a genetic algorithm, and tabu search on a capacity-constrained routing problem. The app visualizes routes, and an independent checker verifies whether a solution meets the problem constraints.
 
-For me, building a project goes beyond working code. It also means getting the rules right, validating the data, and improving the experience through user feedback. I learn by experimenting, asking questions, and making things.
+### [Word Game](https://github.com/mirac-guler/kelime-oyunu)
 
-### Featured projects
+A Turkish word puzzle built with HTML, CSS, and JavaScript. I worked on the timed answer flow, letter hints, scoring, and validation of the question and answer pool. [Play the game](https://mirac-guler.github.io/kelime-oyunu/).
 
-#### 💸 [Expense Tracker](https://github.com/mirac-guler/expense-tracker) — Full Stack
+### Other projects
 
-**My most complete project so far, and my first full-stack application.** Built with Python, FastAPI, SQLite, and vanilla JavaScript, it connects a responsive frontend to my own REST API and database.
-
-- Create, view, edit, and delete expenses, with categories and automatic spending totals.
-- Validate request data with Pydantic and store expenses persistently in SQLite.
-- Connect the frontend to the backend using the Fetch API, with CORS and basic API error handling.
-- Bring the complete flow together: **Frontend → HTTP → FastAPI → SQL → SQLite**.
-
-This project marks my move from frontend-only applications to building the API, backend logic, and database layer behind them.
-
-#### 🧩 [Word Game](https://github.com/mirac-guler/kelime-oyunu)
-
-A browser-based take on a Turkish TV word-game format, with a cozy, nostalgic feel.
-
-- Built with HTML, CSS, and vanilla JavaScript.
-- Includes timers, letter hints, scoring, and a timed answer flow.
-- Involved validating the question-and-answer pool and checking answer lengths.
-- Features a responsive interface and an answer flow refined through user feedback.
-
-**[Play it live →](https://mirac-guler.github.io/kelime-oyunu/)**
-
-#### 🚁 [MediDrone CVRP](https://github.com/Skroople/MediDrone_CVRP)
-
-For our CMP3005 Analysis of Algorithms term project, my team and I built a Python desktop app for planning medical drone deliveries in Istanbul. We modeled deliveries as a Capacitated Vehicle Routing Problem (CVRP), where each route must stay within the drone’s carrying capacity.
-
-- Implemented and compared Clarke–Wright Savings, a Genetic Algorithm, and Tabu Search on benchmark instances and our Istanbul scenario.
-- Built an independent route checker and a desktop interface for visualizing solutions and exploring the effect of Bosphorus crossing penalties.
-
-### Project overview
-
-| Project | What it explores |
-| :--- | :--- |
-| **[Expense Tracker](https://github.com/mirac-guler/expense-tracker)** | **Full-stack development:** FastAPI REST API, Pydantic validation, SQLite persistence, and frontend–backend integration |
-| [Redis Workshop](https://github.com/mirac-guler/redis-workshop) | Redis data structures, Docker setup, Redis CLI, and a leaderboard demo |
-| [Movie Explorer](https://github.com/mirac-guler/movie-explorer) | Movie search, details, and ratings using the OMDb REST API |
-| [Calculator](https://github.com/mirac-guler/calculator) | Keyboard support, calculation history, and DEC / BIN / HEX representations |
-
-### What I'm learning and exploring
-
-| Area | What draws me to it |
-| :--- | :--- |
-| **Systems programming** | Operating systems, memory, and how programs execute |
-| **Compilers** | How the code we write becomes an executable program |
-| **Algorithms** | Solving problems and understanding the trade-offs between approaches |
-| **Databases & SQL** | Organizing, querying, and modeling data |
-| **Web & product development** | Turning an idea into a usable experience |
-
-### Technologies I'm working with
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="40" height="40" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL" title="SQL" width="40" height="40" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" alt="MATLAB" title="MATLAB" width="40" height="40" />
-</p>
-
-I'm currently strengthening my foundations in algorithm analysis, databases, and software engineering. Over time, I want to build a deeper understanding of systems and bring that knowledge into the software I create.
-
----
-
-<div align="center">
-
-*Stay curious. Understand how it works. Build something. Make it better.*
-
-</div>
+- [Redis Workshop](https://github.com/mirac-guler/redis-workshop) covers Redis data structures, Docker setup, and a leaderboard demo.
+- [Movie Explorer](https://github.com/mirac-guler/movie-explorer) uses the OMDb API to search for movies and display details and ratings.
+- [Calculator](https://github.com/mirac-guler/calculator) supports keyboard input, calculation history, and decimal, binary, and hexadecimal views.
