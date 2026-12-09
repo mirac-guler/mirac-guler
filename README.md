@@ -40,6 +40,13 @@ A browser-based take on a Turkish TV word-game format, with a cozy, nostalgic fe
 
 **[Play it live →](https://mirac-guler.github.io/kelime-oyunu/)**
 
+#### 🚁 [MediDrone CVRP](https://github.com/Skroople/MediDrone_CVRP)
+
+For our CMP3005 Analysis of Algorithms term project, my team and I built a Python desktop app for planning medical drone deliveries in Istanbul. We modeled deliveries as a Capacitated Vehicle Routing Problem (CVRP), where each route must stay within the drone’s carrying capacity.
+
+- Implemented and compared Clarke–Wright Savings, a Genetic Algorithm, and Tabu Search on benchmark instances and our Istanbul scenario.
+- Built an independent route checker and a desktop interface for visualizing solutions and exploring the effect of Bosphorus crossing penalties.
+
 ### Project overview
 
 | Project | What it explores |
